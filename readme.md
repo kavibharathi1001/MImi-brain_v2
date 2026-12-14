@@ -4,7 +4,8 @@
 > Real-time WebGL 3D organ exploration, mind-body physiology simulations, 60 FPS GPU particle pathways, 330 guided 6-step micro-lessons, ER Diagnostic Mystery cases, and **Dr. Ellu's Daily MBBS Rounds**—built for seamless desktop and mobile learning.
 
 ---
-
+#Live
+https://sites.google.com/view/mimi-brain-interactive-3d/full-page-embed
 ## ✨ Key Features
 
 - **5 Living 3D Organs (`🧠 Brain`, `❤️ Heart`, `🫁 Lungs`, `🫘 Kidney`, `👁️ Eye`)**  
